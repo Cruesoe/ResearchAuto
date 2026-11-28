@@ -305,8 +305,7 @@ namespace ResearchAuto
             return selected;
         }
 
-        // A def is null when its DLC or mod isn't loaded; never match on null,
-        // or every project with no tab/knowledge category lands in that queue.
+        // A tab def is null when its DLC isn't loaded; matching on null would catch every project without a tab
         private static bool IsAnomaly(ResearchProjectDef p)
         {
             return tabAnomalyDef != null && p.tab == tabAnomalyDef;
