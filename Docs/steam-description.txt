@@ -24,3 +24,6 @@ If you've put thousands of hours into RimWorld, you probably don't care exactly 
 [h2]Compatibility[/h2]
 Not compatible with Research Whatever or Research Queue, because they also pick the next research project.
 Safe to add to an existing save.
+
+[h2]Discord[/h2]
+Questions, bug reports and suggestions are welcome on [url=https://discord.gg/3Sfwq5C7np]Discord[/url].
